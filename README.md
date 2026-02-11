@@ -1,0 +1,1 @@
+# projeto-termo-clone-2Jam1-Beatriz-04
