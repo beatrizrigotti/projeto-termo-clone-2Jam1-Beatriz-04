@@ -1,13 +1,13 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f3f3f3;
+    background-color: black;
     margin: 0;
     padding: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    color: #333;
+    color: red;
 }
 
 .container {
@@ -20,7 +20,7 @@ body {
 h1 {
     font-size: 2.5rem;
     margin-bottom: 20px;
-    color: #333;
+    color: red;
 }
 
 .game-container {
@@ -57,7 +57,7 @@ h1 {
 }
 
 .cell.filled {
-    border-color: #888;
+    border-color: blue;
     animation: pop 0.1s ease;
 }
 
@@ -68,7 +68,7 @@ h1 {
     left: 10%;
     width: 80%;
     height: 2px;
-    background-color: #333;
+    background-color: red;
     animation: blink 1s infinite;
 }
 
@@ -111,9 +111,9 @@ h1 {
 }
 
 .cell.wrong {
-    background-color: #787c7e;
+    background-color: red;
     color: white;
-    border-color: #787c7e;
+    border-color: red;
 }
 
 .message {
@@ -210,9 +210,9 @@ h1 {
 }
 
 .letter.wrong {
-    background-color: #787c7e;
+    background-color: red;
     color: white;
-    border-color: #787c7e;
+    border-color: red;
 }
 
 .align-center-flex {
